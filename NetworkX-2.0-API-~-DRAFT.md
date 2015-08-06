@@ -7,7 +7,7 @@ These are some ideas discussed regarding the 2.0 API
 * Support for MixedGraph and MixedMultiGraph [#1168](https://github.com/networkx/networkx/issues/1168)
 * [Design Specification](https://github.com/networkx/networkx/wiki/Design-Specification) contains a previously proposed API.
 * Behaviour of `G[u][v]/G[u][v][data]/G[u][v][key]/G[u][v][key][data]` (How often do these show up in the existing codebase?)
-* Drop ability to `freeze` a graph. [#1698(comment)]
+* Drop ability to `freeze` a graph. See [#1698](https://github.com/networkx/networkx/issues/1698)
 
 Related issues: [#1246](https://github.com/networkx/networkx/issues/1246),  [#1382](https://github.com/networkx/networkx/issues/1382)
 

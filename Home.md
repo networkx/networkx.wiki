@@ -5,7 +5,7 @@ Welcome to the NetworkX wiki!
 Developer Notes
  - Configuring your fork with [Read the Docs](readthedocs)
  - Formatting copyright, authors, "the top of the module"
- - Formatting docstrings to look nice in code and in sphinx.
+ - Formatting docstrings to look nice in code and in sphinx. (Generally, follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#sections) recommendations.)
  - Guidelines for corner cases
 
 ---
@@ -18,9 +18,9 @@ Developer Notes
     the list will be created when the function is *defined* and it will be the same list for all
     function calls. If you want a new list for each function call use
 
-    def f(nlist=None):
-        if nlist is None:
-            nlist = []
+        def f(nlist=None):
+            if nlist is None:
+                nlist = []
 
     In some functions we allow nodes to be specified with a default of processing all nodes.
     We use `None` to indicate whether an argument was provided or not. Thus, `None`
@@ -31,14 +31,20 @@ Developer Notes
 
  - Explicitly not supporting directed or multigraph in a function:
 
-    Use the decorator in `networkx.utils.not_implemented_for`
-    to designate that function doesn't accept 'directed', 'undirected',
-    'multigraph' or 'graph'. You can string together more than one
-    restriction. The function should have its first argument be the
-    graph object to be checked.
+    Use the decorator `not_implemented_for` in networkx/utils/decorators.py
+    to designate that a function doesn't accept 'directed', 'undirected',
+    'multigraph' or 'graph'. The function should have its first argument be
+    the graph object to be checked.
 
-    @nx.not_implemented_for('digraph', 'multigraph')
-    def function_for_simple_undirected_graph(G, others):
-        pass
+        @nx.not_implemented_for('directed', 'multigraph')
+        def function_not_for_MultiDiGraph(G, others):
+            # function not for graphs that are directed *and* multigraph
+            pass
+
+        @nx.not_implemented_for('directed')
+        @nx.not_implemented_for('multigraph')
+        def function_only_for_Graph(G, others):
+            # function not for directed graphs *or* for multigraphs
+            pass
 
 ---

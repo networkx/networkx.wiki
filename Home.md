@@ -1,15 +1,57 @@
-Welcome to the NetworkX wiki!
-
+# Welcome to the NetworkX wiki!
 [Design Specification - API Sandbox](Design-Specification)
 
-Developer Notes
+# Developer Notes
  - Configuring your fork with [Read the Docs](readthedocs)
- - Formatting copyright, authors, "the top of the module"
+ - Configuring your fork with [Travis-CI](travis_ci)
+ - [The top of the module](#Top_of_Module): Formatting copyright, authors, etc.
+ - [Formatting docstrings](#Docstring_formatting) to look nice in code and in sphinx.
+ - Guidelines for [corner cases](#Corner_cases)
+ - How we tend to [handle None](#Handling_None)
+ - Explicitly [not supporting](#Decorators_for_not_implemented) directed or multigraph in a function
+
+---
+
+### Top of Module
+ 
+Formatting copyright, authors, "the top of the module"
+
+    If you use utf-8 unicode characters in your module the first line should be `# -*- coding: utf-8 -*-`.
+    This is followed by comment lines giving the copyright, a blank comment line and then the authors.
+    The authors can be formatted as 
+
+        # Authors: name (email) and other_name (email)
+
+    or
+
+        # Authors: name (email)
+        #          other_name (email)
+
+    After the authors, the docstring for the module should appear. Use an `r"""` to start the docstring 
+    if you use LaTeX math codes. Otherwise use `"""`. The first line should be a one-line description
+    of the function followed by a blank line and then a description of what the function does.  
+
+    After the module docstring you should import python libraries followed by imports of NetworkX features.
+    Typically this is followed by a definition of `__all__` to list the publicly provided functions of the module.
+    Two blank lines and you can start your code.   
+
+    See [richclub.py](https://github.com/networkx/networkx/blob/master/networkx/algorithms/richclub.py) for an example. It's a good one for sprecial docstring features too.
+
+---
+
+### Docstring formatting
+
  - Formatting docstrings to look nice in code and in sphinx. (Generally, follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#sections) recommendations.)
+
+---
+
+### Corner Cases
+
  - Guidelines for corner cases
 
 ---
 
+### Handling None
  - How we tend to handle `None`
 
     When checking a value against `None` use the `if var is None:` construction.
@@ -29,6 +71,7 @@ Developer Notes
 
 ---
 
+### Decorators for Not Implemented
  - Explicitly not supporting directed or multigraph in a function:
 
     Use the decorator `not_implemented_for` in networkx/utils/decorators.py

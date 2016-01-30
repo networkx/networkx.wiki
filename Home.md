@@ -6,9 +6,9 @@
  - Configuring your fork with [Travis-CI](travis-ci)
  - [The top of the module](#Top-of-Module): Formatting copyright, authors, etc.
  - [Formatting docstrings](#Docstring-formatting) to look nice in code and in sphinx.
- - Guidelines for [corner cases](#Corner-cases)
- - How we tend to [handle None](#Handling-None)
- - Explicitly [not supporting](#Decorators-for-not-implemented) directed or multigraph in a function
+ - Guidelines for [corner cases](#user-content-Corner-cases)
+ - How we tend to [handle None](#user-content-Handling-None)
+ - Explicitly [not supporting](#user-content-Decorators-for-not-implemented) directed or multigraph in a function
 
 ---
 

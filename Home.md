@@ -3,7 +3,7 @@
 
 # Developer Notes
  - Configuring your fork with [Read the Docs](readthedocs)
- - Configuring your fork with [Travis-CI](travis-ci) (-needs-entry-)
+ - Configuring your fork with [Travis-CI](travis-ci) (!needs-help!)
  - [The top of the module](#user-content-Top-of-Module): Formatting copyright, authors, etc.
  - [Formatting docstrings](#user-content-Docstring-formatting) to look nice in code and in sphinx.
  - How we tend to [handle None](#user-content-Handling-None)

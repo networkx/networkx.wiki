@@ -6,7 +6,6 @@
  - Configuring your fork with [Travis-CI](travis-ci)
  - [The top of the module](#Top-of-Module): Formatting copyright, authors, etc.
  - [Formatting docstrings](#Docstring-formatting) to look nice in code and in sphinx.
- - Guidelines for [corner cases](#user-content-Corner-cases)
  - How we tend to [handle None](#user-content-Handling-None)
  - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-Decorators-for-not-implemented) directed or multigraph in a function
 
@@ -42,12 +41,6 @@ Formatting copyright, authors, "the top of the module"
 ### Docstring formatting
 
  - Formatting docstrings to look nice in code and in sphinx. (Generally, follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#sections) recommendations.)
-
----
-
-### Corner Cases
-
- - Guidelines for corner cases
 
 ---
 

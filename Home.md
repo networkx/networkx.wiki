@@ -40,7 +40,8 @@ Formatting copyright, authors, "the top of the module"
 
 ### Docstring formatting
 
- - Formatting docstrings to look nice in code and in sphinx. (Generally, follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#sections) recommendations.)
+ - Formatting docstrings to look nice in code and in sphinx. 
+   (Generally, follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#sections) recommendations.)
 
 ---
 

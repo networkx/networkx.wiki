@@ -8,7 +8,7 @@
  - [Formatting docstrings](#Docstring-formatting) to look nice in code and in sphinx.
  - Guidelines for [corner cases](#user-content-Corner-cases)
  - How we tend to [handle None](#user-content-Handling-None)
- - Explicitly [not supporting](#user-content-Decorators-for-not-implemented) directed or multigraph in a function
+ - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-Decorators-for-not-implemented) directed or multigraph in a function
 
 ---
 

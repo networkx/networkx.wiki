@@ -3,9 +3,9 @@
 
 # Developer Notes
  - Configuring your fork with [Read the Docs](readthedocs)
- - Configuring your fork with [Travis-CI](travis-ci)
- - [The top of the module](#Top-of-Module): Formatting copyright, authors, etc.
- - [Formatting docstrings](#Docstring-formatting) to look nice in code and in sphinx.
+ - Configuring your fork with [Travis-CI](travis-ci) (-needs-entry-)
+ - [The top of the module](#user-content-Top-of-Module): Formatting copyright, authors, etc.
+ - [Formatting docstrings](#user-content-Docstring-formatting) to look nice in code and in sphinx.
  - How we tend to [handle None](#user-content-Handling-None)
  - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-Decorators-for-not-implemented) directed or multigraph in a function
 

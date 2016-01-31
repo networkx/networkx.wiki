@@ -4,7 +4,7 @@
 # Developer Notes
  - Configuring your fork with [Read the Docs](readthedocs)
  - Configuring your fork with [Travis-CI](travis-ci) (!needs-help!)
- - [The top of the module](#user-content-top-of-module): Formatting copyright, authors, etc.
+ - [The top of the module](#user-content-top-of-module): Formatting copyright, authors list, etc.
  - [Formatting docstrings](#user-content-docstring-formatting) to look nice in code and in sphinx.
  - How we tend to [handle None](#user-content-handling-none)
  - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-decorators-for-not-implemented) directed or multigraph in a function
@@ -13,11 +13,11 @@
 
 ### Top of Module
  
-Formatting copyright, authors, "the top of the module"
+Formatting copyright, list of authors, "the top of the module"
 
     If you use utf-8 unicode characters in your module the first line should be `# -*- coding: utf-8 -*-`.
     This is followed by comment lines giving the copyright, a blank comment line and then the authors.
-    The authors can be formatted as 
+    The authors line can be formatted as 
 
         # Authors: name (email) and other_name (email)
 

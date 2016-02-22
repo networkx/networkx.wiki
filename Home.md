@@ -9,9 +9,10 @@
  - How we tend to [handle None](#user-content-handling-none)
  - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-decorators-for-not-implemented) directed or multigraph in a function
  - [squashing commits](#user-content-squashing-commits) (or not)
+
 ---
 
-### Top of Module
+### Copyright, authors, etc
  
 Formatting copyright, list of authors, "the top of the module"
 

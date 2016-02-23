@@ -13,8 +13,8 @@
 ---
 
 ### Copyright, authors, etc
- 
-Formatting copyright, list of authors, "the top of the module"
+
+- Formatting copyright, list of authors, "the top of the module"
 
     If you use utf-8 unicode characters in your module the first line should be `# -*- coding: utf-8 -*-`.
     This is followed by comment lines giving the copyright, a blank comment line and then the authors.

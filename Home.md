@@ -41,8 +41,19 @@
 
 ### Docstring formatting
 
- - Formatting docstrings to look nice in code and in sphinx. 
-   (Generally, follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#sections) recommendations.)
+ - Formatting doc_strings to look nice in code and in sphinx. 
+   First, we generally follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt) recommendations.  Including that we use back-ticks whenever referring to parameters like `G`.
+
+   Additional comments about syntax where it is not so clear from the link above:
+    - our primary goal is to make the docs pretty both in their raw text form and in the html and pdf generated at ReadTheDocs. The guidelines can help, but sometimes you have to make a judgement call.
+    - Python objects True, False and None do not require any formatting.
+    - When appearing in a sentence/paragraph, object types like int and float refer to their class as in: ```:class:`int` ```
+    - literal strings appear as regular text with single quotes, as in: 'full', or 'in+out'
+    - double back-ticks are for longer pieces of python code. (what is long? judgement call)
+    - exceptions are formatted using:  ```:exc:`NetworkXError` ```
+    - math expressions can often be written in ascii-text. For LaTeX formatting use: ```:math:`\sum_{i=0}^{\infty} x^i` ```
+
+   If you are working on doc_string issues, it is very helpful to get sphinx installed locally so you can create the html pages locally and tweak without having to run everything through ReadTheDocs first.  
 
 ---
 

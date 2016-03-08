@@ -42,7 +42,11 @@
 ### Docstring formatting
 
  - Formatting doc_strings to look nice in code and in sphinx. 
-   First, we generally follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt) recommendations.  Including that we use back-ticks whenever referring to parameters like `G`.
+   First, we generally follow [numpydoc](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt) recommendations. For example, we use back-ticks whenever referring to parameters like `G`.
+
+   Common Gotchas:
+    - Sections are separated by underlined headings. The underline must be the same length as the heading.
+    - Extra blank lines are often flagged as Warnings by sphinx. Check for the Warnings when you locally make the docs.
 
    Additional comments about syntax where it is not so clear from the link above:
     - our primary goal is to make the docs pretty both in their raw text form and in the html and pdf generated at ReadTheDocs. The guidelines can help, but sometimes you have to make a judgement call.

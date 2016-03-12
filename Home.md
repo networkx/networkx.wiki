@@ -16,7 +16,10 @@
 
 - Formatting copyright, list of authors, "the top of the module"
 
-    If you use utf-8 unicode characters in your module the first line should be `# -*- coding: utf-8 -*-`.
+    If you use utf-8 unicode characters in your module the first line must be 
+
+        # -*- coding: utf-8 -*-
+
     This is followed by comment lines giving the copyright, a blank comment line and then the authors.
     The authors line can be formatted as 
 
@@ -31,11 +34,11 @@
     if you use LaTeX math codes. Otherwise use `"""`. The first line should be a one-line description
     of the function followed by a blank line and then a description of what the function does.  
 
-    After the module docstring you should import python libraries followed by imports of NetworkX features.
+    After the module docstring, import python libraries followed by imports of any Networkx modules.
     Typically this is followed by a definition of `__all__` to list the publicly provided functions of the module.
-    Two blank lines and you can start your code.   
+    Then add two blank lines and you can start your code.   
 
-    See [richclub.py](https://github.com/networkx/networkx/blob/master/networkx/algorithms/richclub.py) for an example. It's a good one for sprecial docstring features too.
+    See [richclub.py](https://github.com/networkx/networkx/blob/master/networkx/algorithms/richclub.py) for an example. It's also a good example for using special features like displayed math and references.
 
 ---
 

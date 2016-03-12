@@ -4,7 +4,7 @@
 # Developer Notes
  - Configuring your fork with [Read the Docs](readthedocs)
  - Configuring your fork with [Travis-CI](travis-ci) (!needs-help!)
- - [The top of the module](#user-content-top-of-module): Formatting copyright, authors list, etc.
+ - [The top of the module](#user-content-top-of-the-module): Formatting copyright, authors list, etc.
  - [Formatting docstrings](#user-content-docstring-formatting) to look nice in code and in sphinx.
  - How we tend to [handle None](#user-content-handling-none)
  - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-decorators-for-not-implemented) directed or multigraph in a function
@@ -12,7 +12,7 @@
 
 ---
 
-### Copyright, authors, etc
+### Top of the Module
 
 - Formatting copyright, list of authors, "the top of the module"
 

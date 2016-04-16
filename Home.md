@@ -50,6 +50,7 @@
    Common Gotchas:
     - Sections are separated by underlined headings. The underline must be the same length as the heading.
     - Extra blank lines are often flagged as Warnings by sphinx. Check for the Warnings when you locally make the docs.
+    - The preferred order of sections is as follows: Parameters, Returns, Raises, Examples, See also, Notes, References
 
    Additional comments about syntax where it is not so clear from the link above:
     - our primary goal is to make the docs pretty both in their raw text form and in the html and pdf generated at ReadTheDocs. The guidelines can help, but sometimes you have to make a judgement call.

@@ -1,5 +1,85 @@
-Proposed API for Reporting from Di/Multi/Graph
- - nodes() - iterator over nodes
+Proposed API for Di/Multi/Graph
+ 
+Mutating Methods:
+-----------------
+
+- add_node/add_nodes_from
+- add_edge/add_edges_from
+- add_weighted_edges
+- remove_node/remove_nodes_from
+- remove_edge/remove_edges_from
+- clear
+
+Reporting Objects:
+------------------
+
+- graph
+- node
+- adj
+- succ
+- pred
+
+Reporting Views:
+----------------
+
+- name  : property linked to G.graph['name']
+- nodes : NodeView [set-like and dict-like interface to node information]
+    - ```__iter__``` over nodes, 
+    - ```__contains__```, 
+    - ```__len__```, 
+    - Set operations ```&, ^, |, -```, 
+    - ```__getitem__``` provides nodedatadict, 
+    - ```.keys(), .values(), .items(), .get()```, 
+    - ```__call__``` returns **NodeDataView** : Data controlled by arguments ```data``` and ```default```. 
+        If ```data``` is True, full datadict; if ```data``` is string-like, data is the indicated attribute's value or 
+        ```default``` if not present.
+        - ```__len__```
+        - ```__iter__``` over node-data pairs
+        - ```__contains__``` node membership **OR** (node, data) 2-tuple membership check
+        - ```__getitem__``` get data for node
+        - ```__call__``` returns another NodeDataView
+
+- degree : DegreeView [Iterable lookup view of Degree Info. Weighted Degree using Edge Attribute prescribed by  ```weight``` argument as a string. If ```nbunch``` argument present limit iteration to nodes in ```nbunch```]
+    - ```__iter__``` over ```(node, degree)``` pairs for nodes in ```nbunch```
+    - ```__len__``` number of nodes
+    - ```__getitem__``` degree for given node
+
+- edges : EdgeView [set-like and dict-like interface for Edge Info]
+    - ```__iter__``` over edge tuples. 2-tuples for graph/digraph; 3-tuples ```(u, v, key)``` for multigraphs
+    - ```__contains__``` check 2-tuples/3-tuples for membership
+    - Set operations ```&, ^, |, -```
+    - ```__getitem__``` return edge datadict for given 2-tuple/3-tuple
+    - ```__len__``` number of edges
+    - ```__call__``` returns **EdgeDataView** : Data controlled by arguments ```data``` and ```default```. 
+        If ```data is True```, full datadict; if ```data is False```, no data; if ```data``` is string-like, data is the indicated attribute's value or 
+        ```default``` if not present.  Argument ```nbunch``` limits edges to those incident to nodes in nbunch.
+        - ```__iter__``` over edge data tuples: possibly ```(u, v, key, data)```. ```key``` only for multigraph when 
+            argument ```keys is True```, ```data``` controlled by the ```data``` argument as described above.
+        - ```__contains__``` checks tuples ```(u, v, key, data)``` (or shorter see above) for membership.
+
+Reporting Methods:
+------------------
+
+- neighbors
+- get_edge_data
+- adjacency_iter
+- has_node
+- has_edge
+- number of nodes
+- number of edges
+- copy
+- to_(un)directed
+- subgraph
+- nodes_with_selfloops
+- selfloop_edges
+- number_of_selfloops
+
+Helper Functions/Filters:
+
+- nbunch_iter
+
+
+- nodes() - iterator over nodes
  - neighbors(n, data=False, default=None, combine_multiedges=None) - iterator over neighbors of n.
     - If data is True: iterator over (nbr, eattr_dict)
     - if data not in (False,True): iterator over (nbr, eattr_dict[data])

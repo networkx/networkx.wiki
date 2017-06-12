@@ -60,13 +60,13 @@ Reporting Views:
 Reporting Methods:
 ------------------
 
-- neighbors
-- get_edge_data
-- adjacency_iter
-- has_node
-- has_edge
-- number of nodes
-- number of edges
+- ```neighbors(n)``` iterator over neighbors. Largely deprecated via ```G.adj[n]```. ```successors/predecessors``` are similar for DiGraph
+- ```get_edge_data``` Return the edge data for an edge tuple. Largely deprecated by ```G.edges[u, v].get(data, default)``` 
+- ```adjacency_iter``` iterator over (node, neighbors-dict) pairs. Largely deprecated by ```G.adj.items()```
+- ```has_node``` membership check for Nodes. Largely deprecated by ```node in G```, or ```node in G.nodes```
+- ```has_edge``` membership check for edge tuples. Largely deprecated by ```(u, v) in G.edges```
+- ```number_of_nodes/order``` Largely deprecated by ```len(G.nodes)```
+- ```number of edges``` with no arguments same as ```len(G.edges)```, with arguments ```u, v``` return how many edges between those two nodes.
 - copy
 - to_(un)directed
 - subgraph

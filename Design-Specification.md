@@ -29,7 +29,7 @@ Reporting Views:
     - ```__len__```, 
     - Set operations ```&, ^, |, -```, 
     - ```__getitem__``` provides nodedatadict, 
-    - ```.keys(), .values(), .items(), .get()```, 
+    - ```.keys(), .values(), .items(), .data(), .get()```, ```data``` is like ```__call__``` 
     - ```__call__``` returns **NodeDataView** : Data controlled by arguments ```data``` and ```default```. 
         If ```data``` is True, full datadict; if ```data``` is string-like, data is the indicated attribute's value or 
         ```default``` if not present.

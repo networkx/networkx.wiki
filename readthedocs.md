@@ -12,7 +12,7 @@ To enable auto-building of NetworkX documentation on your fork:
 4. Navigate to the project `username-networkx`, click the "Admin" button, and then select "Advanced Settings" in the left pane.
 5. Check the box "Install your project inside a virtualenv using setup.py install".
 6. Type "doc/requirements.txt" into the "Requirements file" field.
-7. Type "doc/source/conf.py" into the "Python configuration file".
+7. Type "doc/conf.py" into the "Python configuration file".
 8. Set the "Privacy Level" to "Protected".
 9. Check the box "Give the virtual environment access to the global site-packages dir".
 10. Click "Submit".

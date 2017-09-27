@@ -50,6 +50,7 @@ Reporting Views:
     - Set operations ```&, ^, |, -```
     - ```__getitem__``` return edge datadict for given 2-tuple/3-tuple
     - ```__len__``` number of edges
+    - ```.keys(), .values(), .items(), .data(), .get()```, ```data``` is like ```__call__``` 
     - ```__call__``` returns **EdgeDataView** : Data controlled by arguments ```data``` and ```default```. 
         If ```data is True```, full datadict; if ```data is False```, no data; if ```data``` is string-like, data is the indicated attribute's value or 
         ```default``` if not present.  Argument ```nbunch``` limits edges to those incident to nodes in nbunch.
@@ -80,3 +81,22 @@ Helper Functions/Filters:
 
 For Directed Graphs we also have in/out_neighbors, in/out_edges, in/out_degree.
 Neighbors and edges are out_neighbors and out_edges. Degree is the sum of in_degree and out_degree.
+
+Performance
+-----------
+
+It is often hard to predict performance with Python because there are so many things that affect it. So the following are general rules of thumb and you need to profile your code to find out what is the bottleneck in your specific case.
+
+- In general, it is better to stay close to compiled code rather than interpreted code. It is better not to have to look up functions. It is sometimes better to not have to look up variables or object attributes. Do these things outside of your inner loops wherever possible.
+
+- Performance is often better with integer nodes (see ```convert_node_labels_to_integers```). Depending on what you are doing with node or edge attributes, it may be better to store them off of the Graph object as e.g. NumPy arrays. This is not the case when using NetworkX algorithms that access the attributes. But some applications only require NetworkX to report connection structure.
+
+- A common question is the relative performance of the base Graph methods.  There are a few places where there is more than one way to get the same information. Which is better performance? Generally, use methods that are closer to the underlying dict methods; e.g. ```len(G)``` is slightly better than ```G.number_of_nodes()```.
+
+**Neighbors of a node** (iteration): ```G.adj[n]``` is slightly faster than ```G.neighbors(n)``` which is usually faster than ```G.edges(n)```. But if you are iterating over all nodes, finding the neighbors of each, ```G.adj.items()``` works well but covers each edge twice, while ```G.edges()``` is slightly slower because it covers each edge once. For DiGraphs ```G.pred[n]``` is better than ```G.predecessors(n)``` is better than ```G.in_edges(n)```. And ```G.adj.items()``` is about the same as ```G.edges()```.
+
+**Neighbor of a node?** (contains): ```G.adj[n]``` is much better than ```G.neighbors(n)``` or ```G.edges(n)```. (It uses the dict contains method instead of list.)
+
+**Degree of all nodes**: ```G.degree``` is usually what you want. ```dict(G.degree)``` when you will be repeatedly looking up. ```[d for n,d in G.degree]``` is a list of the degree values. But ```[len(nbrs) for n, nbrs in G.adj.items()]``` may be faster.
+
+**Degree of one node**: ```G.degree[n]``` is usually what you want. ```len(G.adj[n])``` may be slightly faster, but usually not worth it.

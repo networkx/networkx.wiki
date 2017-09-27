@@ -2,7 +2,6 @@
 [Design Specification - API Sandbox](Design-Specification)
 
 # Developer Notes
- - Configuring your fork with [Read the Docs](readthedocs)
  - Configuring your fork with [Travis-CI](travis-ci) (!needs-help!)
  - [The top of the module](#user-content-top-of-the-module): Formatting copyright, authors list, etc.
  - [Formatting docstrings](#user-content-docstring-formatting) to look nice in code and in sphinx.
@@ -53,7 +52,7 @@
     - The preferred order of sections is as follows: Parameters, Returns, Raises, Examples, See also, Notes, References
 
    Additional comments about syntax where it is not so clear from the link above:
-    - our primary goal is to make the docs pretty both in their raw text form and in the html and pdf generated at ReadTheDocs. The guidelines can help, but sometimes you have to make a judgement call.
+    - our primary goal is to make the docs pretty both in their raw text form and in the html and pdf. The guidelines can help, but sometimes you have to make a judgement call.
     - Python objects True, False and None do not require any formatting.
     - When appearing in a sentence/paragraph, object types like int and float refer to their class as in: ```:class:`int` ```
     - literal strings appear as regular text with single quotes, as in: 'full', or 'in+out'

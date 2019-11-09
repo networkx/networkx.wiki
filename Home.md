@@ -3,9 +3,6 @@
 
 # Developer Notes
  - Configuring your fork with [Travis-CI](travis-ci) (!needs-help!)
- - [The top of the module](#user-content-top-of-the-module): Formatting copyright, authors list, etc.
- - [Formatting docstrings](#user-content-docstring-formatting) to look nice in code and in sphinx.
- - How we tend to [handle None](#user-content-handling-none)
  - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-decorators-for-not-implemented) directed or multigraph in a function
  - [squashing commits](#user-content-squashing-commits) (or not)
 

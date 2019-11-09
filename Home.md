@@ -2,7 +2,6 @@
 [Design Specification - API Sandbox](Design-Specification)
 
 # Developer Notes
- - Configuring your fork with [Travis-CI](travis-ci) (!needs-help!)
  - Explicitly [not supporting](http://github.com/networkx/networkx/wiki#user-content-decorators-for-not-implemented) directed or multigraph in a function
  - [squashing commits](#user-content-squashing-commits) (or not)
 
